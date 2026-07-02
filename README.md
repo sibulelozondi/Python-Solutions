@@ -6,8 +6,7 @@ A collection of Python projects that solve everyday problems, build interactive 
 
 This repository currently includes projects such as:
 
-- Website Availability Checker
-- Step Counter
-- Text Formatter
+- 01-Website-Security-Checker
+
 
 Additional solutions covering software development, problem-solving, and Python programming will be added over time.
